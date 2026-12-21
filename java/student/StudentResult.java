@@ -1,4 +1,3 @@
-
 public class StudentResult {
 
     public static double average(int[] marks) {
